@@ -1,0 +1,6 @@
+{
+  "name": "Slimfile",
+  "description": "Fast local bulk image and PDF compression suite with resizing, format conversion, target file-size limits, metadata stripping, before/after comparison, ZIP export, and PDF merge/split/reorder tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="/assets/aistudio/Gemini_Generated_Image_a4a168b0c2dcc0de_42aeaee1.png"
+    />
+    <title>Compressor V3 — Local Bulk Image & PDF Compression</title>
+    <meta
+      name="description"
+      content="Fast local bulk image and PDF compression suite with resizing, format conversion, target file-size limits, metadata stripping, before/after comparison, ZIP export, and PDF merge/split/reorder tools."
+    />
+    <meta property="og:title" content="Compressor V3 — Local Bulk Image & PDF Compression" />
+    <meta
+      property="og:description"
+      content="Fast local bulk image and PDF compression directly in your browser. Zero uploads, complete privacy."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('slimfile-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--bg-canvas)] text-[var(--fg-primary)] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
